@@ -1,0 +1,91 @@
+% 01_tecnicas.tex  (se incluye desde main.tex)
+% ---------------------------------------------------------------------
+% 4. ENTREVISTAS
+\begin{frame}{Técnica 1: Entrevistas}
+  \vspace{0.2cm}
+  \begin{columns}[T]
+    \begin{column}{0.48\textwidth}
+      \tarjeta{6.2cm}{Pasos}{%
+        \begin{enumerate}\setlength{\itemsep}{0pt}
+          \item Preparar: objetivo, interesados y guion
+          \item Escuchar, repreguntar, no sugerir soluciones
+          \item Documentar: notas o grabación con permiso
+          \item Validar el resumen con el entrevistado
+        \end{enumerate}}\\[4pt]
+      \tarjeta{6.2cm}{Limitaciones}{%
+        \begin{itemize}\setlength{\itemsep}{0pt}
+          \item Consume tiempo y depende del entrevistador
+          \item Conocimiento tácito difícil de expresar; riesgo de sesgo
+        \end{itemize}}
+    \end{column}
+    \begin{column}{0.48\textwidth}
+      \tarjeta{6.2cm}{Ventajas}{%
+        \begin{itemize}\setlength{\itemsep}{0pt}
+          \item Información detallada y de primera mano
+          \item Se aclaran dudas en el momento
+        \end{itemize}}\\[4pt]
+      \tarjeta{6.2cm}{Cuándo usarla}{%
+        Al inicio del proyecto, con pocos interesados clave o un dominio desconocido.}
+    \end{column}
+  \end{columns}
+\end{frame}
+
+% ---------------------------------------------------------------------
+% 5. PROTOTIPADO
+\begin{frame}{Técnica 2: Prototipado}
+  \vspace{0.2cm}
+  \begin{columns}[T]
+    \begin{column}{0.48\textwidth}
+      \tarjeta{6.2cm}{Pasos}{%
+        \begin{enumerate}\setlength{\itemsep}{0pt}
+          \item Elegir requisitos poco claros o de alto riesgo
+          \item Construir el prototipo (papel, maqueta o funcional)
+          \item Presentarlo a los usuarios y observar
+          \item Recoger retroalimentación y refinar requisitos
+        \end{enumerate}}\\[4pt]
+      \tarjeta{6.2cm}{Tipos}{%
+        \begin{itemize}\setlength{\itemsep}{0pt}
+          \item Desechable vs.\ evolutivo
+          \item Horizontal (interfaz) vs.\ vertical (funcionalidad)
+        \end{itemize}}
+    \end{column}
+    \begin{column}{0.48\textwidth}
+      \tarjeta{6.2cm}{Ventajas y limitaciones}{%
+        \scriptsize\textbf{Ventajas}
+        \begin{itemize}\setlength{\itemsep}{-2pt}
+          \item Hace tangibles los requisitos
+          \item Revela necesidades que nadie mencionó
+        \end{itemize}
+        \textbf{Limitaciones}
+        \begin{itemize}\setlength{\itemsep}{-2pt}
+          \item El cliente puede confundirlo con el sistema final
+          \item Puede desviar la atención hacia lo visual
+        \end{itemize}}\\[4pt]
+      \tarjeta{6.2cm}{Cuándo usarla}{%
+        Requisitos ambiguos o sistemas con mucha interacción de usuario.}
+    \end{column}
+  \end{columns}
+\end{frame}
+
+% ---------------------------------------------------------------------
+% 6. SE COMPLEMENTAN
+\begin{frame}{Las técnicas se complementan}
+  \vspace{0.9cm}
+  \centering
+  \begin{tikzpicture}[
+      caja/.style={draw=blanco,line width=1.5pt,fill=teal,rounded corners=10pt,
+                   minimum width=2.6cm,text width=2.6cm,minimum height=1.9cm,align=center,font=\small},
+      flecha/.style={-{Stealth[length=3mm]},line width=1.5pt,celeste}]
+    \node[caja] (e) {\textbf{ENTREVISTA}\\[4pt]Descubre};
+    \node[caja,right=0.45cm of e] (m) {\textbf{MODELADO}\\[4pt]Visual Paradigm};
+    \node[caja,right=0.45cm of m] (p) {\textbf{PROTOTIPO}\\[4pt]Figma Make};
+    \node[caja,right=0.45cm of p] (v) {\textbf{VALIDACIÓN}\\[4pt]Nuevos requisitos};
+    \draw[flecha] (e) -- (m); \draw[flecha] (m) -- (p); \draw[flecha] (p) -- (v);
+    \draw[flecha] (v.south) -- ++(0,-0.6) -| (e.south);
+  \end{tikzpicture}
+
+  \vspace{0.8cm}
+  La ingeniería de requisitos es \alert{iterativa}: el prototipo valida lo que
+  salió de la entrevista y descubre lo que faltó.
+\end{frame}
+

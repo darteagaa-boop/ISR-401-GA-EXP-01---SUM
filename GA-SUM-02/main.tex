@@ -1,0 +1,176 @@
+% =====================================================================
+% EXP-1 · ISR-401 · GA-SUM-02
+% Técnicas de elicitación y herramientas automatizadas de apoyo a la IR
+% Visual Paradigm + Figma Make
+% Integrantes: Danela Arteaga · Luis Paca · Roselyn Sanchez
+%
+% Compilar:  pdflatex main.tex -> bibtex main -> pdflatex main.tex (x2)
+% Imágenes:  carpeta img/  (reemplazar por capturas REALES de
+%            Visual Paradigm y Figma Make con el mismo nombre de archivo)
+% Lo marcado con \pendiente{...} sale en celeste entre corchetes:
+% completarlo antes de entregar.
+% =====================================================================
+\documentclass[aspectratio=169,11pt]{beamer}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+
+\usepackage{graphicx}
+\usepackage{url}
+\usepackage{booktabs}
+\usepackage{array}
+\usepackage{colortbl}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta,positioning,calc}
+
+% ---------- Paleta (igual a la versión de Canva) ----------
+\definecolor{fondo}{HTML}{213443}
+\definecolor{teal}{HTML}{3E8391}
+\definecolor{tealosc}{HTML}{2C5F6B}
+\definecolor{celeste}{HTML}{BDF4FF}
+\definecolor{blanco}{HTML}{FFFFFF}
+
+\setbeamercolor{background canvas}{bg=fondo}
+\setbeamercolor{normal text}{fg=blanco}
+\setbeamercolor{frametitle}{fg=blanco}
+\setbeamercolor{title}{fg=blanco}
+\setbeamercolor{subtitle}{fg=celeste}
+\setbeamercolor{item}{fg=celeste}
+\setbeamercolor{enumerate item}{fg=celeste}
+\setbeamercolor{alerted text}{fg=celeste}
+\setbeamercolor{bibliography entry author}{fg=blanco}
+\setbeamercolor{bibliography entry title}{fg=celeste}
+\setbeamercolor{bibliography entry note}{fg=blanco}
+\setbeamercolor{bibliography entry location}{fg=celeste!80}
+\setbeamertemplate{bibliography item}{\color{celeste}$\bullet$}
+\setbeamerfont{frametitle}{size=\LARGE,series=\bfseries}
+\setbeamertemplate{navigation symbols}{}
+\setbeamertemplate{frametitle}{\vspace{0.35cm}\centering\MakeUppercase{\insertframetitle}\par}
+\setbeamertemplate{footline}{\hfill{\color{celeste!70}\scriptsize\insertframenumber}\hspace{0.4cm}\vspace{0.2cm}}
+
+% Decoración de fondo (ondas teal en las esquinas)
+\setbeamertemplate{background}{%
+  \begin{tikzpicture}[remember picture,overlay]
+    \fill[teal!80] (current page.north west) ++(0,-0.9) .. controls +(1.2,0.25) and +(-0.6,-0.4) .. ++(2.4,0.9) -- cycle;
+    \fill[teal!80] (current page.south east) ++(-5,0) .. controls +(1.5,1.3) and +(-1.2,-0.2) .. ++(5,1.4) -- (current page.south east) -- cycle;
+    \draw[teal,line width=1pt] (current page.south west) ++(0.1,0.55) -- ++(1.6,0) circle (0.1);
+  \end{tikzpicture}}
+
+% Tarjeta con encabezado
+\newcommand{\tarjeta}[3]{% ancho, título, contenido
+  \begin{tikzpicture}
+    \node[fill=teal,rounded corners=8pt,text width=#1,inner sep=8pt,align=left,minimum height=2.15cm,anchor=north west] (c) at (0,0)
+      {{\normalsize\bfseries #2}\par\vspace{1pt}\footnotesize #3};
+  \end{tikzpicture}}
+% Píldora (etiqueta)
+\newcommand{\pildora}[1]{\tikz[baseline=(p.base)]\node[fill=teal,rounded corners=10pt,inner xsep=7pt,inner ysep=4pt,font=\small\bfseries] (p) {#1};}
+\newlength{\filaw}\setlength{\filaw}{4.3cm}
+\newcommand{\fila}[2]{\pildora{#1} & {\color{celeste}$\rightarrow$} & \footnotesize #2\\[5pt]}
+\newcommand{\pendiente}[1]{{\color{celeste}\itshape [#1]}}
+
+\title{Técnicas de elicitación y herramientas automatizadas de apoyo a la IR}
+\subtitle{Visual Paradigm + Figma Make}
+\author{Danela Arteaga \and Luis Paca \and Roselyn Sanchez}
+\institute{ISR-401 · Ingeniería de Requisitos · GA-SUM-02}
+\date{2 de diciembre de 2026}
+
+\begin{document}
+
+% ---------------------------------------------------------------------
+% 1. PORTADA
+\begin{frame}[plain]
+  \vspace{0.8cm}
+  {\color{teal!70!celeste}\fontsize{20}{24}\selectfont\bfseries TÉCNICAS DE ELICITACIÓN Y HERRAMIENTAS\par}
+  {\fontsize{24}{29}\selectfont\bfseries AUTOMATIZADAS DE APOYO A LA {\color{celeste}IR}\par}
+  \vspace{0.5cm}
+  \pildora{VISUAL PARADIGM + FIGMA MAKE}\par
+  \vspace{1.1cm}
+  {\normalsize DANELA ARTEAGA \;-\; LUIS PACA \;-\; ROSELYN SANCHEZ}\par
+  \vspace{0.15cm}
+  {\small\color{celeste} ISR-401 · Ingeniería de Requisitos · \insertdate}
+\end{frame}
+
+% ---------------------------------------------------------------------
+% 2. ¿POR QUÉ IMPORTA?
+\begin{frame}{¿Por qué importa la elicitación?}
+  \vspace{0.4cm}
+  \begin{columns}[c]
+    \begin{column}{0.33\textwidth}\centering
+      \begin{tikzpicture}
+        \draw[celeste,line width=3pt,fill=teal] (0,0) circle (2.1);
+        \node[font=\fontsize{40}{40}\selectfont\bfseries,text=fondo] at (0,0.25) {?};
+        \node[font=\small\bfseries,text=fondo] at (0,-0.75) {¿Qué necesita};
+        \node[font=\small\bfseries,text=fondo] at (0,-1.15) {realmente?};
+      \end{tikzpicture}
+    \end{column}
+    \begin{column}{0.62\textwidth}
+      \large
+      Elicitar no es solo ``preguntar qué quiere el cliente''. Es
+      \alert{descubrir necesidades}, incluso las que el propio cliente no
+      sabe expresar.
+
+      \vspace{0.5cm}
+      Un requisito mal comprendido no se queda en el papel: se arrastra al
+      diseño, al código y a las pruebas, y \alert{cuanto más tarde se
+      detecta, más caro resulta corregirlo}.
+    \end{column}
+  \end{columns}
+\end{frame}
+
+% ---------------------------------------------------------------------
+% 3. AGENDA
+\begin{frame}{¿Qué veremos hoy?}
+  \vspace{0.6cm}
+  \centering
+  \begin{tikzpicture}[num/.style={circle,fill=teal,minimum size=1.2cm,font=\Large\bfseries},
+                      caja/.style={draw=blanco,line width=1.5pt,rounded corners=10pt,fill=teal,
+                                   text width=8.4cm,minimum height=1.15cm,inner xsep=12pt,font=\bfseries,align=left}]
+    \foreach \y/\n/\a/\b in {0/01/DOS TÉCNICAS:/ENTREVISTAS Y PROTOTIPADO,
+                             -1.6/02/DOS HERRAMIENTAS:/VISUAL PARADIGM Y FIGMA MAKE,
+                             -3.2/03/UNA DEMOSTRACIÓN:/UN CICLO COMPLETO DE ELICITACIÓN}{
+      \node[num] at (0,\y) {\n};
+      \node[caja,anchor=west] at (1.0,\y) {\a\\\b};
+    }
+  \end{tikzpicture}
+\end{frame}
+
+\input{secciones/01_tecnicas}
+
+\input{secciones/02_herramientas}
+
+\input{secciones/03_demostracion}
+
+\input{secciones/04_recomendacion}
+
+% ---------------------------------------------------------------------
+% 13. CONCLUSIONES
+\begin{frame}{Conclusiones}
+  \vspace{0.6cm}
+  \large
+  \begin{itemize}\setlength{\itemsep}{14pt}
+    \item Ninguna técnica basta sola: entrevistas y prototipos se complementan.
+    \item Las herramientas CASE aportan orden y trazabilidad; la IA generativa
+          aporta velocidad para validar.
+    \item La IA es un apoyo: el criterio del ingeniero sigue siendo indispensable.
+  \end{itemize}
+\end{frame}
+
+% ---------------------------------------------------------------------
+% 14. REFERENCIAS (desde referencias.bib)
+\begin{frame}[allowframebreaks]{Referencias}
+  \footnotesize
+  \nocite{*}
+  \bibliographystyle{apalike}
+  \bibliography{referencias}
+\end{frame}
+
+% ---------------------------------------------------------------------
+% 15. CIERRE
+\begin{frame}[plain]
+  \vspace{1.6cm}
+  {\color{teal!70!celeste}\fontsize{60}{62}\selectfont\bfseries MUCHAS\par}
+  {\fontsize{60}{62}\selectfont\bfseries GRACIAS\par}\vspace{0.5cm}
+  {\Large\color{celeste} ¿Preguntas?}
+\end{frame}
+
+\end{document}

@@ -1,1 +1,6 @@
-En la pantalla de pedido agrega un campo "Alergias o restricciones del cliente" con opciones como mariscos, gluten, lácteos y maní. Si se marca una alergia, el panel "Recomendado por IA" no debe sugerir platos con ese ingrediente y debe mostrar una alerta. En la vista de cocina, muestra la alergia en rojo junto al pedido. Además, corrige lo detectado en la verificación: 1) agrega margen superior en todas las pantallas para que el título no se corte con la muesca del teléfono; 2) elimina el saludo "Hola, Camila" que no fue solicitado; y 3) cuando cocina marque un pedido como listo, muestra un aviso visible de "Pedido listo" en la pantalla de mesas para el mesero.
+PLANTILLA: se completa con lo que encuentre la verificación de la ronda 3. No usarla tal cual.
+
+Corrige el prototipo con estos cambios:
+1. Elimina [elemento que agregó la IA y que no viene de ningún requisito ni caso de uso].
+2. Agrega [elemento que faltó], porque es un requisito: [RC-0X y su descripción].
+3. Corrige [elemento que no se comporta como dice el requisito], para que [comportamiento esperado según el RC].
