@@ -1,17 +1,1 @@
-Crea un prototipo de aplicación para un restaurante, con tres vistas que se puedan alternar: "Mesero", "Cliente" y "Cocina". Usa datos ficticios y no incluyas datos personales de clientes.
-
-Vista Mesero:
-1. Selección de mesa: mesas en cuadrícula que indiquen si están libres u ocupadas.
-2. Registrar pedido de la mesa elegida: lista de platos con precios, cantidad de cada plato, total y botón "Enviar a cocina".
-3. Opción "Registrar alergias" dentro del pedido, que solo se usa si el cliente tiene una alergia o restricción (por ejemplo mariscos, gluten, lácteos o maní).
-4. Panel opcional "Recomendado por IA" dentro del pedido, con 3 platos que son los más vendidos en la franja horaria actual. Si hay alergias registradas, no debe recomendar platos con esos ingredientes.
-5. Aviso visible cuando la cocina marca un pedido como listo.
-
-Vista Cliente:
-1. Pantalla desde la mesa con los platos recomendados por IA, sin poder enviar pedidos.
-
-Vista Cocina:
-1. Lista de pedidos pendientes ordenados por tiempo de espera (el más antiguo primero), con la mesa, los platos, los minutos de espera y las alergias resaltadas en rojo.
-2. Botón "Marcar como listo" en cada pedido, que avisa al mesero.
-
-Usa colores sobrios y botones grandes, pensados para uso rápido en el salón.
+Crea un prototipo de app móvil para meseros de un restaurante en Ecuador con tres pantallas navegables: 1) selección de mesa, con mesas en cuadrícula que indiquen si están libres u ocupadas; 2) registro de pedido para la mesa elegida, con un panel destacado de "Recomendado por IA" que sugiera platos según lo más vendido a esa hora, la lista de platos con precios, el total y un botón "Enviar a cocina"; 3) vista de cocina con los pedidos pendientes, el tiempo de espera y un botón "Marcar como listo". Usa colores rojo y blanco.
