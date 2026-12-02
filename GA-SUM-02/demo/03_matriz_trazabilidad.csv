@@ -1,0 +1,7 @@
+ID_requisito,Requisito,Fuente,Caso_de_uso,Pantalla_prototipo,Estado
+RF-01,Registrar pedido y enviarlo a cocina,Entrevista,CU-01 Registrar pedido,Pedido (v1),Validado
+RF-02,Recomendar platos por franja horaria,Entrevista,CU-02 Recomendar platos con IA,Pedido - panel IA (v1),Validado
+RF-03,Ver pedidos pendientes con tiempo de espera,Entrevista,CU-03 Ver pedidos en cocina,Cocina (v1),Validado
+RF-04,Marcar pedido como listo,Entrevista,CU-04 Marcar pedido como listo,Cocina (v1),Validado
+RF-05,Registrar alergias y filtrar recomendaciones,Prototipo (validacion),CU-05 Registrar alergias del cliente,Pedido - campo alergias (v2),Agregado en la demostracion
+RNF-01,Recomendacion explicable,Analisis del equipo,CU-02 Recomendar platos con IA,Pedido - panel IA,Pendiente
