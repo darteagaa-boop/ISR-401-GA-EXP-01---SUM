@@ -12,6 +12,8 @@
 | `exposicion.tex` | Código fuente de las slides (LaTeX/Beamer) |
 | `exposicion.pdf` | Slides compiladas |
 | `img/` | Imágenes usadas en las slides |
+| `demo/` | Prompts, enlace y verificación del prototipo en Figma Make |
+| `video/` | Video de respaldo de la demostración |
 
 ## Cómo reproducir las slides
 
