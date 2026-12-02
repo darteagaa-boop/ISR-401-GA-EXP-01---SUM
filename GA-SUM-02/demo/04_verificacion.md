@@ -16,6 +16,10 @@ Revisión del equipo sobre lo que generó Figma Make (plan educativo, 2 de dicie
 - **Defecto visual persistente:** los encabezados superiores (`SALÓN PRINCIPAL`, `EN TIEMPO REAL`) se solapan parcialmente con la muesca superior del marco móvil; pese a pedir mayor margen en `04_prompt2.txt`, el solapamiento persistió en la pantalla de mesas.
 - **Brecha funcional de seguridad en v2:** al activar `Alergia: Mariscos`, la IA sí excluyó el Ceviche de camarón del panel de recomendaciones y lo marcó con la etiqueta `Restricción` (con un error de concordancia: `"Se ocultaron 1 plato no compatibles"`), pero dejó habilitado el botón `+`, permitiendo enviar un pedido con Ceviche de camarón a cocina pese a la alergia marcada.
 
+## Requisito no funcional pendiente
+
+- **RNF-01 Recomendación explicable:** no validado en el prototipo. El panel de IA muestra los platos recomendados, pero no explica el motivo de cada sugerencia. Queda como trabajo futuro para la siguiente iteración.
+
 ## Conclusión
 
 Figma Make aceleró la obtención de un prototipo interactivo navegable en minutos y permitió descubrir el requisito crítico de alergias (`RF-05`) y la omisión del aviso al mesero (`RF-04`). Sin embargo, la verificación manual evidenció elementos inventados, fallos de maquetación y una brecha de validación de alergias que confirman que la salida de la IA siempre requiere revisión humana.
