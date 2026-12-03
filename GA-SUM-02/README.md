@@ -12,7 +12,7 @@
 |---|---|
 | Compilador | `pdflatex` (TeX Live o MiKTeX; también Overleaf con pdfLaTeX) |
 | Archivo principal | `main.tex` |
-| Bibliografía | `referencias.bib` con BibTeX (estilo `apalike`) |
+| Bibliografía | `referencias.bib` con BibTeX (estilo `IEEEtran`) |
 | Salida | `main.pdf` |
 
 Orden de comandos (desde la carpeta `GA-SUM-02/`):
