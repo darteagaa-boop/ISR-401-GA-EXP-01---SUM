@@ -45,7 +45,7 @@ Dependencias LaTeX: `beamer`, `inputenc`, `fontenc`, `lmodern`, `graphicx`, `url
 
 1. `01_entrevista_anonimizada.pdf`: entrevista simulada y anonimizada con el administrador del restaurante, con líneas numeradas.
 2. `02_requisitos_candidatos.md`: requisitos candidatos con su línea de origen (`RF-01` a `RF-04` de la entrevista; `RF-05` descubierto con el prototipo; `RNF-01` del análisis del equipo).
-3. `03_guia_modelo_vp.md` y `03_matriz_trazabilidad.csv`: especificación del diagrama de casos de uso y trazabilidad requisito → caso de uso → pantalla del prototipo (capturas en `img/vp_diagrama.png` y `img/vp_matriz.png`).
+3. `03_guia_modelo_vp.md` y `03_matriz_trazabilidad.csv`: especificación del diagrama de casos de uso y trazabilidad requisito → caso de uso → pantalla del prototipo (imagen del diagrama en `img/vp_diagrama.png` e imagen de la matriz en `img/vp_matriz.png`).
 4. `04_prompt1.txt`, `04_prompt2.txt`, `04_prototipo_enlace.md`, `04_verificacion.md`: instrucciones a Figma Make, enlace del prototipo y verificación real de v1 y v2.
 
 ## Capturas
@@ -53,6 +53,6 @@ Dependencias LaTeX: `beamer`, `inputenc`, `fontenc`, `lmodern`, `graphicx`, `url
 | Archivo | Herramienta / Origen | Versión | Fecha |
 |---|---|---|---|
 | `img/vp_diagrama.png` | Visual Paradigm | Community Edition | 2/12/2026 |
-| `img/vp_matriz.png` | Matriz derivada del modelo en Visual Paradigm (`03_matriz_trazabilidad.csv`) | Community Edition | 2/12/2026 |
+| `img/vp_matriz.png` | Imagen generada con Claude a partir del modelo y de `03_matriz_trazabilidad.csv` (no es captura de Visual Paradigm) | Claude Sonnet 5.5 | - |
 | `img/figma_prototipo_v1.png` | Figma Make | Plan educativo | 2/12/2026 |
 | `img/figma_prototipo_v2.png` | Figma Make | Plan educativo | 2/12/2026 |
