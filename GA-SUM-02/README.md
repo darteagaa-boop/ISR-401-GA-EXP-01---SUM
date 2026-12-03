@@ -24,18 +24,18 @@ pdflatex main.tex
 pdflatex main.tex
 ```
 
-Dependencias LaTeX: `beamer`, `inputenc`, `fontenc`, `lmodern`, `graphicx`, `url`, `booktabs`, `array`, `colortbl`, `tikz` (librerías `arrows.meta`, `positioning`, `calc`). Todas vienen en una instalación estándar de TeX Live o MiKTeX.
+Dependencias LaTeX: `beamer`, `inputenc`, `fontenc`, `lmodern`, `graphicx`, `url`, `booktabs`, `array`, `colortbl`, `tikz` (librerías `arrows.meta`, `positioning`, `calc`) y el estilo BibTeX `IEEEtran`. Todas vienen en una instalación estándar de TeX Live o MiKTeX.
 
 ## Estructura
 
 | Ruta | Contenido |
 |---|---|
-| `main.tex` | Preámbulo, portada, introducción, conclusiones, referencias y cierre |
+| `main.tex` | Preámbulo, portada, introducción, conclusiones, declaración de uso de IA, referencias IEEE y cierre |
 | `secciones/01_tecnicas.tex` | Entrevistas, prototipado y cómo se complementan |
 | `secciones/02_herramientas.tex` | Visual Paradigm, matriz de trazabilidad, Figma Make y comparación |
 | `secciones/03_demostracion.tex` | Contexto y demostración en vivo |
-| `secciones/04_recomendacion.tex` | Recomendación para el PFC |
-| `referencias.bib` | Referencias |
+| `secciones/04_recomendacion.tex` | Recomendación fundamentada para el PFC (razones, riesgo y mitigación) |
+| `referencias.bib` | Referencias bibliográficas en formato BibTeX para `IEEEtran` |
 | `img/` | Capturas de las herramientas (ver tabla de capturas) |
 | `demo/` | Entradas y salidas de la demostración, en orden |
 | `video/respaldo_demo.mp4` | Grabación de respaldo de la demostración |
@@ -43,16 +43,16 @@ Dependencias LaTeX: `beamer`, `inputenc`, `fontenc`, `lmodern`, `graphicx`, `url
 
 ## Flujo de la demostración (`demo/`)
 
-1. `01_entrevista_anonimizada.pdf`: entrevista simulada con el administrador del restaurante, con líneas numeradas.
-2. `02_requisitos_candidatos.md`: requisitos candidatos con su línea de origen (RF-01 a RF-04 de la entrevista; RF-05 descubierto con el prototipo; RNF-01 del análisis del equipo).
-3. `03_matriz_trazabilidad.csv`: trazabilidad requisito → caso de uso → pantalla del prototipo (modelo en `img/vp_diagrama.png` y `img/vp_matriz.png`).
-4. `04_prompt1.txt`, `04_prompt2.txt`, `04_prototipo_enlace.md`, `04_verificacion.md`: instrucciones a Figma Make, enlace del prototipo y verificación de lo generado.
+1. `01_entrevista_anonimizada.pdf`: entrevista simulada y anonimizada con el administrador del restaurante, con líneas numeradas.
+2. `02_requisitos_candidatos.md`: requisitos candidatos con su línea de origen (`RF-01` a `RF-04` de la entrevista; `RF-05` descubierto con el prototipo; `RNF-01` del análisis del equipo).
+3. `03_guia_modelo_vp.md` y `03_matriz_trazabilidad.csv`: especificación del diagrama de casos de uso y trazabilidad requisito → caso de uso → pantalla del prototipo (capturas en `img/vp_diagrama.png` y `img/vp_matriz.png`).
+4. `04_prompt1.txt`, `04_prompt2.txt`, `04_prototipo_enlace.md`, `04_verificacion.md`: instrucciones a Figma Make, enlace del prototipo y verificación real de v1 y v2.
 
 ## Capturas
 
-| Archivo | Herramienta | Versión | Fecha |
+| Archivo | Herramienta / Origen | Versión | Fecha |
 |---|---|---|---|
 | `img/vp_diagrama.png` | Visual Paradigm | Community Edition | 2/12/2026 |
-| `img/vp_matriz.png` | Visual Paradigm | Community Edition | 2/12/2026 |
+| `img/vp_matriz.png` | Matriz derivada del modelo en Visual Paradigm (`03_matriz_trazabilidad.csv`) | Community Edition | 2/12/2026 |
 | `img/figma_prototipo_v1.png` | Figma Make | Plan educativo | 2/12/2026 |
 | `img/figma_prototipo_v2.png` | Figma Make | Plan educativo | 2/12/2026 |
