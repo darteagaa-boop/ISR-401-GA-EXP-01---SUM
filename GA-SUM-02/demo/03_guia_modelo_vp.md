@@ -1,6 +1,6 @@
 # Modelo en Visual Paradigm
 
-Entrada: `02_requisitos_candidatos.md`. Captura del diagrama: `img/vp_diagrama.png` (Visual Paradigm Community Edition, 2/12/2026). Matriz derivada: `03_matriz_trazabilidad.csv` e `img/vp_matriz.png`.
+Entrada: `02_requisitos_candidatos.md`. Captura del diagrama: `img/vp_diagrama.png` (Visual Paradigm Community Edition, 2/12/2026). Matriz derivada: `03_matriz_trazabilidad.csv`.
 
 **Límite del sistema:** "Sistema de Gestión del Restaurante"
 **Actores:** Mesero, Cocinero, Cliente
