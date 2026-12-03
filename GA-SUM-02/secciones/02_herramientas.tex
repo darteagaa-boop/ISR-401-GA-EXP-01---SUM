@@ -22,12 +22,7 @@
 
 % ---------------------------------------------------------------------
 % 7b. MATRIZ DE TRAZABILIDAD
-\begin{frame}{Matriz de trazabilidad}
-  \vspace{0.1cm}
-  \centering
-  \fcolorbox{celeste}{white}{\includegraphics[width=0.90\linewidth]{img/vp_matriz.png}}\\[3pt]
-  {\scriptsize\color{celeste} Matriz generada con IA a partir del modelo y de \texttt{03\_matriz\_trazabilidad.csv}; no es una captura de Visual Paradigm}
-\end{frame}
+\begin{frame}{Matriz de trazabilidad} \vspace{0.1cm}\centering\small\renewcommand{\arraystretch}{1.35}\setlength{\tabcolsep}{4pt}\setlength{\arrayrulewidth}{0.8pt}\arrayrulecolor{celeste!60} \begin{tabular}{>{\columncolor{tealosc}\bfseries\raggedright\arraybackslash}p{3.4cm}>{\columncolor{teal}\raggedright\arraybackslash}p{2.4cm}*{5}{>{\columncolor{teal}\centering\arraybackslash}p{1.05cm}}}\hline\rowcolor{tealosc}\textbf{Requisito} & \textbf{Fuente} & \textbf{CU-01} & \textbf{CU-02} & \textbf{CU-03} & \textbf{CU-04} & \textbf{CU-05}\\\hline RF-01 Registrar pedido & Entrevista (L4) & $\checkmark$ & & & &\\\hline RF-02 Recomendar con IA & Entrevista (L8, L16) & ext. & $\checkmark$ & & &\\\hline RF-03 Ver pedidos en cocina & Entrevista (L6) & & & $\checkmark$ & &\\\hline RF-04 Marcar pedido como listo & Entrevista (L10--L14) & & & & $\checkmark$ &\\\hline RF-05 Registrar alergias & Prototipo (validación) & ext. & ext. & & & $\checkmark$\\\hline\end{tabular} \par\vspace{0.3cm}{\footnotesize\color{celeste} $\checkmark$ cubre el requisito \,·\, ext. = relación «extend»}\par\vspace{0.1cm}{\footnotesize\color{celeste} CU-01 Registrar pedido \,·\, CU-02 Recomendar con IA \,·\, CU-03 Ver pedidos en cocina \,·\, CU-04 Marcar pedido como listo \,·\, CU-05 Registrar alergias} \end{frame}
 
 % ---------------------------------------------------------------------
 % 8. FIGMA MAKE
