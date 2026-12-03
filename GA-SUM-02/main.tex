@@ -5,10 +5,6 @@
 % Integrantes: Danela Arteaga · Luis Paca · Roselyn Sanchez
 %
 % Compilar:  pdflatex main.tex -> bibtex main -> pdflatex main.tex (x2)
-% Imágenes:  carpeta img/  (reemplazar por capturas REALES de
-%            Visual Paradigm y Figma Make con el mismo nombre de archivo)
-% Lo marcado con \pendiente{...} sale en celeste entre corchetes:
-% completarlo antes de entregar.
 % =====================================================================
 \documentclass[aspectratio=169,11pt]{beamer}
 \usepackage[utf8]{inputenc}
@@ -23,7 +19,7 @@
 \usepackage{tikz}
 \usetikzlibrary{arrows.meta,positioning,calc}
 
-% ---------- Paleta (igual a la versión de Canva) ----------
+% ---------- Paleta ----------
 \definecolor{fondo}{HTML}{213443}
 \definecolor{teal}{HTML}{3E8391}
 \definecolor{tealosc}{HTML}{2C5F6B}
@@ -42,7 +38,7 @@
 \setbeamercolor{bibliography entry title}{fg=celeste}
 \setbeamercolor{bibliography entry note}{fg=blanco}
 \setbeamercolor{bibliography entry location}{fg=celeste!80}
-\setbeamertemplate{bibliography item}{\color{celeste}$\bullet$}
+\setbeamertemplate{bibliography item}{\color{celeste}\insertbiblabel}
 \setbeamerfont{frametitle}{size=\LARGE,series=\bfseries}
 \setbeamertemplate{navigation symbols}{}
 \setbeamertemplate{frametitle}{\vspace{0.35cm}\centering\MakeUppercase{\insertframetitle}\par}
@@ -66,7 +62,6 @@
 \newcommand{\pildora}[1]{\tikz[baseline=(p.base)]\node[fill=teal,rounded corners=10pt,inner xsep=7pt,inner ysep=4pt,font=\small\bfseries] (p) {#1};}
 \newlength{\filaw}\setlength{\filaw}{4.3cm}
 \newcommand{\fila}[2]{\pildora{#1} & {\color{celeste}$\rightarrow$} & \footnotesize #2\\[5pt]}
-\newcommand{\pendiente}[1]{{\color{celeste}\itshape [#1]}}
 
 \title{Técnicas de elicitación y herramientas automatizadas de apoyo a la IR}
 \subtitle{Visual Paradigm + Figma Make}
@@ -107,12 +102,12 @@
       \large
       Elicitar no es solo ``preguntar qué quiere el cliente''. Es
       \alert{descubrir necesidades}, incluso las que el propio cliente no
-      sabe expresar.
+      sabe expresar~\cite{ireb2026,pohl2025}.
 
       \vspace{0.5cm}
       Un requisito mal comprendido no se queda en el papel: se arrastra al
       diseño, al código y a las pruebas, y \alert{cuanto más tarde se
-      detecta, más caro resulta corregirlo}.
+      detecta, más caro resulta corregirlo}~\cite{wiegers2013}.
     \end{column}
   \end{columns}
 \end{frame}
@@ -143,29 +138,39 @@
 \input{secciones/04_recomendacion}
 
 % ---------------------------------------------------------------------
-% 13. CONCLUSIONES
+% CONCLUSIONES
 \begin{frame}{Conclusiones}
   \vspace{0.6cm}
   \large
   \begin{itemize}\setlength{\itemsep}{14pt}
-    \item Ninguna técnica basta sola: entrevistas y prototipos se complementan.
+    \item Ninguna técnica basta sola: entrevistas y prototipos se complementan~\cite{ireb2026,pohl2025}.
     \item Las herramientas CASE aportan orden y trazabilidad; la IA generativa
-          aporta velocidad para validar.
-    \item La IA es un apoyo: el criterio del ingeniero sigue siendo indispensable.
+          aporta velocidad para validar~\cite{cheng2026,siddeshwar2024}.
+    \item La IA es un apoyo: el criterio y la verificación del ingeniero siguen siendo indispensables.
   \end{itemize}
 \end{frame}
 
 % ---------------------------------------------------------------------
-% 14. REFERENCIAS (desde referencias.bib)
+% DECLARACIÓN DE USO DE IA (Norma 6.7 de la guía)
+\begin{frame}{Declaración de uso de IA}
+  \vspace{0.3cm}\setlength{\filaw}{8.9cm}
+  \begin{tabular}{@{}m{3.45cm}@{}>{\centering\arraybackslash}m{0.5cm}@{}>{\raggedright\arraybackslash}m{\filaw}@{}}
+    \fila{HERRAMIENTAS}{Claude (Anthropic, web 2026) y Google Gemini (web, 2026), distintas a Figma Make que es objeto de la demostración}
+    \fila{PROPÓSITO}{Apoyo en sintaxis LaTeX/Beamer, ordenamiento del guion oral y revisión del formato de citas IEEE}
+    \fila{VERIFICACIÓN}{Referencias contrastadas con obras reales y DOI/ISBN; compilación local limpia con \texttt{pdflatex} y \texttt{bibtex}; diagramas, capturas y pruebas de Figma Make ejecutados manualmente por el equipo}
+  \end{tabular}
+\end{frame}
+
+% ---------------------------------------------------------------------
+% REFERENCIAS (formato IEEE desde referencias.bib)
 \begin{frame}[allowframebreaks]{Referencias}
-  \footnotesize
-  \nocite{*}
+  \scriptsize
   \bibliographystyle{IEEEtran}
   \bibliography{referencias}
 \end{frame}
 
 % ---------------------------------------------------------------------
-% 15. CIERRE
+% CIERRE
 \begin{frame}[plain]
   \vspace{1.6cm}
   {\color{teal!70!celeste}\fontsize{60}{62}\selectfont\bfseries MUCHAS\par}
