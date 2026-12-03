@@ -6,11 +6,11 @@
   \begin{columns}[c]
     \begin{column}{0.58\textwidth}
       \begin{tabular}{@{}m{3.15cm}@{}>{\centering\arraybackslash}m{0.5cm}@{}>{\raggedright\arraybackslash}m{\filaw}@{}}
-        \fila{TIPO}{Herramienta CASE de modelado}
-        \fila{FUNCIONES IR}{Casos de uso y requisitos, historias de usuario, matriz de trazabilidad}
-        \fila{MADUREZ}{En el mercado desde 2002; más de 320\,000 usuarios; escritorio y en línea}
-        \fila{LICENCIA}{Community gratuita (no comercial, sin IA); IA solo en ediciones de pago}
-        \fila{CASOS REALES}{Empresas Fortune 500, universidades y gobiernos; premio Jolt 2004}
+        \fila{TIPO}{Herramienta CASE de modelado~\cite{vpabout}}
+        \fila{FUNCIONES IR}{Casos de uso y requisitos, historias de usuario, trazabilidad~\cite{vpusecase2025}}
+        \fila{MADUREZ}{En el mercado desde 2002; más de 320\,000 usuarios; escritorio y en línea~\cite{vpabout}}
+        \fila{LICENCIA}{Community gratuita (no comercial, sin IA); IA y matriz automática en ediciones de pago}
+        \fila{CASOS REALES}{Empresas Fortune 500, universidades y gobiernos; premio Jolt 2004~\cite{vpabout}}
       \end{tabular}
     \end{column}
     \begin{column}{0.40\textwidth}\centering
@@ -21,12 +21,12 @@
 \end{frame}
 
 % ---------------------------------------------------------------------
-% 7b. MATRIZ DE TRAZABILIDAD (Visual Paradigm)
+% 7b. MATRIZ DE TRAZABILIDAD
 \begin{frame}{Matriz de trazabilidad}
   \vspace{0.1cm}
   \centering
-  \fcolorbox{celeste}{white}{\includegraphics[width=0.92\linewidth]{img/vp_matriz.png}}\\[3pt]
-  {\scriptsize\color{celeste} Visual Paradigm · requisitos del restaurante trazados a casos de uso y validación}
+  \fcolorbox{celeste}{white}{\includegraphics[width=0.90\linewidth]{img/vp_matriz.png}}\\[3pt]
+  {\scriptsize\color{celeste} Matriz derivada del modelo en Visual Paradigm Community Edition (\texttt{03\_matriz\_trazabilidad.csv}) · 2/12/2026}
 \end{frame}
 
 % ---------------------------------------------------------------------
@@ -36,11 +36,11 @@
   \begin{columns}[c]
     \begin{column}{0.58\textwidth}
       \begin{tabular}{@{}m{3.15cm}@{}>{\centering\arraybackslash}m{0.5cm}@{}>{\raggedright\arraybackslash}m{\filaw}@{}}
-        \fila{TIPO}{IA generativa: de instrucción en texto a prototipo}
-        \fila{FUNCIONES IR}{Prototipos funcionales e interactivos a partir de una descripción; se refinan conversando con la IA}
-        \fila{MADUREZ}{Lanzada en mayo de 2025 (beta), disponible para todos desde julio de 2025, dentro de Figma}
+        \fila{TIPO}{IA generativa: de instrucción en texto a prototipo~\cite{figmaconfig2025}}
+        \fila{FUNCIONES IR}{Prototipos funcionales e interactivos a partir de texto; se refinan iterando con la IA~\cite{figmamaketips}}
+        \fila{MADUREZ}{Lanzada en mayo de 2025 (beta)~\cite{figmaconfig2025}, disponibilidad general en julio de 2025~\cite{figmamakega}}
         \fila{LICENCIA}{Gratis con el plan educativo (créditos de IA mensuales)}
-        \fila{CASOS REALES}{Diseñadores, ingenieros y PM validan ideas; Figma la usó para la experiencia 3D de Config London}
+        \fila{CASOS REALES}{Diseñadores, ingenieros y PM validan ideas; Figma la usó en Config London~\cite{figmamakega}}
       \end{tabular}
     \end{column}
     \begin{column}{0.40\textwidth}\centering
@@ -53,9 +53,9 @@
 % ---------------------------------------------------------------------
 % 9. COMPARACIÓN
 \begin{frame}{Comparación}
-  \vspace{0.3cm}
+  \vspace{0.25cm}
   \centering
-  \small\renewcommand{\arraystretch}{1.3}
+  \small\renewcommand{\arraystretch}{1.28}
   \setlength{\arrayrulewidth}{0.8pt}
   \arrayrulecolor{celeste!60}
   \begin{tabular}{>{\columncolor{tealosc}\bfseries}p{3.2cm}>{\columncolor{teal}}p{4.5cm}>{\columncolor{teal}}p{4.5cm}}
@@ -63,14 +63,13 @@
     \rowcolor{tealosc}\textbf{Criterio} & \textbf{Visual Paradigm} & \textbf{Figma Make}\\\hline
     Fase de la IR        & Análisis, especificación, trazabilidad & Elicitación y validación\\\hline
     Resultado            & Modelos y diagramas formales           & Prototipo navegable\\\hline
-    Uso de IA            & No (Community) / Sí (pago)             & Sí, es su base\\\hline
-    Trazabilidad         & Alta (matrices, relaciones)            & Baja\\\hline
+    Uso de IA            & No (Community) / Sí (pago)             & Sí, es su base~\cite{figmamakega}\\\hline
+    Trazabilidad         & Alta (relaciones y soporte de matriz)  & Baja\\\hline
     Curva de aprendizaje & Media--alta                            & Baja\\\hline
     Costo para nosotros  & Gratis (Community)                     & Gratis (plan educativo)\\\hline
-    Principal riesgo     & Lento para validar con el cliente      & Resultados variables e inexactos\\\hline
+    Principal riesgo     & Lento para validar con el cliente      & Salidas variables o inexactas~\cite{cheng2026,siddeshwar2024}\\\hline
   \end{tabular}
 
-  \vspace{0.35cm}
+  \vspace{0.3cm}
   \alert{\bfseries No compiten, se complementan.}
 \end{frame}
-

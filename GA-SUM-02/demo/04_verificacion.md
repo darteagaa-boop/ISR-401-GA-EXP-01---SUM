@@ -18,7 +18,7 @@ Revisión del equipo sobre lo que generó Figma Make (plan educativo, 2 de dicie
 
 ## Requisito no funcional pendiente
 
-- **RNF-01 Recomendación explicable:** no validado en el prototipo. El panel de IA muestra los platos recomendados, pero no explica el motivo de cada sugerencia. Queda como trabajo futuro para la siguiente iteración.
+- **RNF-01 Recomendación explicable:** validado solo de forma parcial. En v1 el panel de IA mostró una nota general estática (*"Seco de chivo y ceviche lideran las ventas entre 12:00 y 14:00"*), pero no explica de forma dinámica el motivo específico de cada plato sugerido. Queda como trabajo pendiente para la siguiente iteración.
 
 ## Conclusión
 

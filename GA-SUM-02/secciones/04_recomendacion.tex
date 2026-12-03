@@ -2,14 +2,12 @@
 % ---------------------------------------------------------------------
 % 12. RECOMENDACIÓN PARA EL PFC (parte C de la guía)
 \begin{frame}{Recomendación para nuestro PFC}
-  \vspace{0.3cm}\setlength{\filaw}{9.2cm}
-  \begin{tabular}{@{}m{3.15cm}@{}>{\centering\arraybackslash}m{0.5cm}@{}>{\raggedright\arraybackslash}m{\filaw}@{}}
-    \fila{PROYECTO}{Sistema de Gestión de Restaurante con IA}
-    \fila{TÉCNICAS}{Entrevistas con el administrador del restaurante, luego prototipado para validar}
-    \fila{HERRAMIENTAS}{Visual Paradigm para modelar y trazar; Figma Make para validar rápido con usuarios}
+  \vspace{0.2cm}\setlength{\filaw}{9.1cm}
+  \begin{tabular}{@{}m{3.25cm}@{}>{\centering\arraybackslash}m{0.45cm}@{}>{\raggedright\arraybackslash}m{\filaw}@{}}
+    \fila{PROYECTO}{Sistema de Gestión de Restaurante con IA (meseros, cocineros y administrador)}
+    \fila{RAZÓN 1}{\textbf{Entrevistas:} pocos actores clave con operación diaria concreta; capturan primero el flujo real y sus problemas~\cite{ireb2026,wiegers2013}}
+    \fila{RAZÓN 2}{\textbf{Prototipado:} pedidos y cocina en hora pico tienen alta interacción; Figma Make valida pantallas rápido y revela requisitos tácitos (alergias)}
+    \fila{HERRAMIENTAS}{Visual Paradigm Community para modelar casos de uso y trazabilidad; Figma Make para validar iteraciones con usuarios}
+    \fila{MITIGACIÓN}{\textbf{Riesgo:} la IA puede inventar funciones u omitir controles críticos~\cite{cheng2026,siddeshwar2024}. \alert{Medida:} verificar cada salida contra \texttt{02\_requisitos\_candidatos.md} y con usuarios reales}
   \end{tabular}
-
-  \vspace{0.3cm}
-  \alert{Precaución:} la IA acelera, pero los requisitos se validan con usuarios reales.
 \end{frame}
-
